@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edgar Development Portfolio</title>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="icon" type="image/x-icon" href="./faviconPortfolio.ico">
+
+</head>
+
+<body>
+
+  <header>
+    <nav class="navbar">
+      <a href="D:/Edgar_Portoflio/index.html" class="logo">EDGAR <span>MIRANDA JR.</span></a>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="D:/Edgar_Portoflio/index.html">🏠︎ Home</a></li>
+        <li><a href="D:/Edgar_Portoflio/index.html#projects">🗒 Projects</a></li>
+        <li><a href="D:/Edgar_Portoflio/index.html#about">ⓘ About</a></li>
+        <li><a href="D:/Edgar_Portoflio/index.html#contact">✉ Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="about" class="about">
+      <div class="container">
+        <h2 class="section-title">VLANDS</h2>
+        <div class="about-grid">
+
+          <!-- projects facts -->
+          <div class="project-facts-container">
+            <table style="margin: auto; border-spacing: 50px 5px;">
+              <tbody>
+                <tr>
+                  <td class="pp-facts-cell"><strong>Project Status</strong></td>
+                  <td class="pp-facts-cell">Published</td>
+                </tr>
+                <tr>
+                  <td class="pp-facts-cell"><strong>Project Type</strong></td>
+                  <td class="pp-facts-cell">Professional Project</td>
+                </tr>
+                <tr>
+                  <td class="pp-facts-cell"><strong>Project Duration</strong></td>
+                  <td class="pp-facts-cell">~2 months</td>
+                </tr>
+                <tr>
+                  <td class="pp-facts-cell"><strong>Software Used</strong></td>
+                  <td class="pp-facts-cell">Playcanvas Engine</td>
+                </tr>
+                <tr>
+                  <td class="pp-facts-cell"><strong>Languages Used</strong></td>
+                  <td class="pp-facts-cell">Javascript, PHP, MySQL Database</td>
+                </tr>
+                <tr>
+                  <td class="pp-facts-cell"><strong>Primary Role(s)</strong></td>
+                  <td class="pp-facts-cell">Junior Game Developer</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <!-- end of projects facts -->
+
+          <!-- projects contents -->
+          <div class="project-contents">
+            <h1>About VLANDS</h1>
+            <p>
+              My first ever project that I've handled when I was just starting out. I mainly fix issues reported by the
+              QAs on this project. I learned a lot about playcanvas when I started on this project as it does have an
+              advance codebase which also tackles database used for the game.
+            </p>
+            <br>
+
+            <!-- Start -->
+            <h1>Bug Fixing & Issue Resolution</h1>
+            <p>
+              - Addressed and resolved bugs and issues reported by the Quality Assurance (QA) team.
+              <br>
+              - Investigated reported issues and implemented fixes to ensure intended game functionality.
+              <br>
+              - Performed necessary adjustments and corrections based on QA feedback.
+            </p>
+            <!-- End  -->
+          </div>
+          <!-- end of projects contents -->
+        </div>
+      </div>
+    </section>
+
+    <script>
+      const menuBtn = document.getElementById('menuBtn');
+      const navLinks = document.getElementById('navLinks');
+
+      menuBtn.addEventListener('click', () => {
+        const isOpen = navLinks.classList.toggle('active');
+        menuBtn.setAttribute('aria-expanded', isOpen);
+        menuBtn.textContent = isOpen ? '✕' : '☰';
+      });
+
+      document.querySelectorAll('.nav-links a').forEach(link => {
+        link.addEventListener('click', () => {
+          navLinks.classList.remove('active');
+          menuBtn.setAttribute('aria-expanded', 'false');
+          menuBtn.textContent = '☰';
+        });
+      });
+
+    </script>
+
+  </main>
+
+  <footer>
+    <p>© 2026 Edgar Miranda Jr. All Rights Reserved.</p>
+    <p>Designed & Built with passion for games.</p>
+  </footer>
+
+</body>
+
+</html>

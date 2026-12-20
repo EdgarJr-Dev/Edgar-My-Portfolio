@@ -1,0 +1,300 @@
+:root {
+  --dark: #011627;
+  --pink: #ff3366;
+  --teal: #2ec4b6;
+  --white: #f6f7f8;
+  --blue: #20a4f3;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--dark);
+  color: var(--white);
+  font-family: 'Inter', sans-serif;
+  line-height: 1.6;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-image: url('D:/Edgar_Portoflio/FrontEnd/BG/batthern.png');
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  width: min(1120px, 90%);
+  margin: auto;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(1, 22, 39, 0.8);
+  border-bottom: 2px solid rgba(46, 196, 182, .2);
+}
+
+.navbar {
+  width: min(1120px, 90%);
+  margin: auto;
+}
+
+nav {
+  min-height: 75px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-family: Orbitron, sans-serif;
+  font-size: 1.3rem;
+  color: var(--teal);
+  font-weight: 800;
+}
+
+.logo span {
+  color: var(--pink);
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.nav-links a:hover {
+  color: var(--teal);
+  /* background-color: var(--pink);
+  padding: 40% 0 40% 0; */
+}
+
+.menu-btn {
+  display: none;
+  background: none;
+  color: white;
+  border: 0;
+  font-size: 1.8rem;
+  cursor: pointer;
+}
+
+/* GAMEPLAY VIDEO SECTION */
+
+#autoPlayVideo {
+  width: 100%;
+  padding: 0;
+  margin: 0 0 20px 0;
+}
+
+.video-wrapper {
+  position: relative;
+  width: 100%;
+
+  /* Maximum horizontal size */
+  max-width: 100%;
+
+  /* Limit vertical height */
+  height: clamp(450px, 45vw, 650px);
+
+  overflow: hidden;
+  background: #011627;
+}
+
+/* VIDEO */
+
+.video-wrapper video {
+  width: 100%;
+  height: 100%;
+  display: block;
+
+  object-fit: cover;
+
+  /* Adjust which part of the video is visible */
+  object-position: center 40%;
+}
+
+/* IMAGE */
+
+.img-wrapper {
+  display: flex;
+  justify-content: center;
+}
+
+
+
+/* SECTIONS */
+
+section {
+  padding: 35px 0 50px 0;
+  margin: 50px;
+}
+
+.section-title {
+  font-family: Orbitron, sans-serif;
+  font-size: clamp(1.7rem, 4vw, 2.5rem);
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.section-title span {
+  color: var(--pink);
+}
+
+.section-subtitle {
+  color: #9eb0bd;
+  margin-bottom: 40px;
+  display: flex;
+  justify-content: center;
+}
+
+/* ABOUT */
+
+.about {
+  background: #0b2539;
+  border-top: 1px solid #183b50;
+  border-bottom: 1px solid #183b50;
+  width: 60%;
+  border-radius: 18px;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 45px;
+  /* align-items: start; */
+}
+
+.about-text {
+  color: #b5c4d0;
+}
+
+.project-contents {
+  width: 100%;
+  min-height: 200px;
+  padding: 20px;
+
+}
+
+footer {
+  border-top: 2px solid rgba(46, 196, 182, .2);
+  padding: 25px;
+  text-align: center;
+  color: #9eb0bd;
+  font-size: .85rem;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 950px) {
+  .about {
+    width: 80%;
+  }
+}
+
+@media(max-width: 768px) {
+  .menu-btn {
+    display: block;
+  }
+
+  .about {
+    width: 100%;
+  }
+
+  .container {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-content: center;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .img-wrapper {
+    height: clamp(240px, 100vw, 800px);
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 75px;
+    left: 0;
+    width: 100%;
+    background: var(--dark);
+    flex-direction: column;
+    padding: 25px 5%;
+    gap: 20px;
+    border-bottom: 1px solid var(--teal);
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding: 65px 0;
+  }
+
+  .hero p {
+    margin: 0 auto 25px;
+  }
+
+  .buttons {
+    justify-content: center;
+  }
+
+  .hero-image {
+    max-height: 350px;
+    aspect-ratio: 16/9;
+  }
+
+  .projects-grid,
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+
+  section {
+    padding: 60px 0;
+  }
+
+  #autoPlayVideo {
+    margin-bottom: 30px;
+  }
+
+  .video-wrapper {
+    height: clamp(240px, 55vw, 400px);
+  }
+
+  .expand-video {
+    width: 40px;
+    height: 40px;
+    right: 15px;
+    bottom: 15px;
+  }
+}
+
+@media(max-width: 420px) {
+  .skills {
+    grid-template-columns: 1fr;
+  }
+
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+}

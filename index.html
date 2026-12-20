@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edgar Development Portfolio</title>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="FrontEnd/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="icon" type="image/x-icon" href="./faviconPortfolio.ico">
+
+</head>
+
+<body>
+
+  <header>
+    <nav class="container">
+      <a href="#autoPlayVideo" class="logo">EDGAR <span>MIRANDA JR.</span></a>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#autoPlayVideo">🏠︎ Home</a></li>
+        <li><a href="#projects">🗒 Projects</a></li>
+        <li><a href="#about">ⓘ About</a></li>
+        <li><a href="#contact">✉ Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="autoPlayVideo">
+      <div class="video-wrapper" id="videoWrapper">
+
+        <video id="portfolioVideo" autoplay muted loop playsinline preload="auto">
+          <source src="Videos/videoHiglightPortfolio.mp4" type="video/mp4">
+          Your browser does not support HTML video.
+        </video>
+
+        <button class="expand-video" id="expandVideo" aria-label="View video fullscreen" title="Expand video">
+          ⛶
+        </button>
+
+      </div>
+    </section>
+
+
+    <section id="about" class="about">
+      <div class="container">
+        <h2 class="section-title">ABOUT <span>ME</span></h2>
+        <div class="about-grid">
+          <p class="about-text">
+            Hello! I am Edgar, a game developer from the Philippines. I graduated cum laude from STI College Meycauayan
+            studying Information Technology. I enjoy programming gameplay mechanics, solving technical challenges,
+            experimenting with game engines, and bringing creative ideas to life.
+
+            <br><br>
+            Here you can see the projects that I've had the opportunity of contributing to, and some personal projects
+            that I've worked on before. I have a strong sense of curiosity on how things work behind the beautiful front
+            end of a video game, and this fuels my eagerness to learn new things and take on challenges. I also make
+            sure that my work are clean and re-usable throughout the project that I am working on.
+          </p>
+
+          <div class="skills">
+            <div class="skill">Unreal Engine</div>
+            <div class="skill">Playcanvas Engine</div>
+            <div class="skill">Godot Engine</div>
+            <div class="skill">Gameplay Mechanics</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <h2 class="section-title">PROFESSIONAL <span>PROJECTS</span></h2>
+        <p class="section-subtitle">
+          A selection of games I've take part with.
+        </p>
+
+        <div class="projects-grid">
+
+          <article class="project-card">
+            <a href="./Pages/afrog_page/afrog_page.html">
+              <img src="./Project_photos/AFROG.jpg" alt="Project one">
+              <div class="project-info">
+                <h3>AFROG</h3>
+                <p>
+                  A 3D multiplayer game, whereas you play as a humanoid frog and find your way to the portal exit,
+                  fighting monsters along the way, and using unique items.
+                </p>
+                <p>
+                  <span>Contributions:</span><br>
+                  - Range Projectile System, AOE 3D monster attack, Monster Spawner System, Monster Stats, Monster Traps
+                </p>
+                <p>
+                  <span>Studio:</span><br>
+                  - Wannaverse Philippines
+                </p>
+                <span class="tech">Unreal Engine</span>
+                <span class="tech">Blueprints</span>
+                <span class="tech">3D</span>
+                <span class="tech">Multiplayer</span>
+                <span class="tech">Desktop</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="project-card">
+            <a href="./Pages/hide_pc_page/hide_page.html">
+              <img src="./Project_photos/Hide_PC.png" alt="Project two">
+              <div class="project-info">
+                <h3>HIDE AND SEEK PLAYCANVAS</h3>
+                <p>
+                  A simple 2D/3D multiplayer game wherein you play hide and seek with friends, coop, or solo. You either
+                  play as a hider or a seeker, both have unique items that make the experience good.
+                </p>
+                <p>
+                  <span>Contributions:</span><br>
+                  - Seeker AI roaming modes, Seeker AI detection modes, Healthbar, Firebase Login API, and Login
+                  Monitoring
+                </p>
+                <p>
+                  <span>Studio:</span><br>
+                  - Wannaverse Philippines
+                </p>
+                <span class="tech">Playcanvas Engine</span>
+                <span class="tech">Code</span>
+                <span class="tech">3D</span>
+                <span class="tech">Multiplayer</span>
+                <span class="tech">Browser-based</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="project-card">
+            <a href="./Pages/vlands_page/vlands_page.html">
+              <img src="./Project_photos/Vlands.png" alt="Project three">
+              <div class="project-info">
+                <h3>VLANDS</h3>
+                <p>
+                  A 3D multiplayer game kind of like "The Sims", in this game, you build your own house on a certain
+                  plot.
+                  You can buy or sell stuff on this game to other players. There is drivable cars, dynamic shops, and
+                  parks to explore on this game with friends.
+                </p>
+                <p>
+                  <span>Contributions:</span><br>
+                  - Bug Fixing & Issue Resolution
+                </p>
+                <p>
+                  <span>Studio:</span><br>
+                  - Wannaverse Philippines
+                </p>
+                <span class="tech">Playcanvas Engine</span>
+                <span class="tech">Code</span>
+                <span class="tech">3D</span>
+                <span class="tech">Multiplayer</span>
+                <span class="tech">Browser-based</span>
+              </div>
+            </a>
+          </article>
+
+
+
+        </div>
+      </div>
+    </section>
+
+    <section class="pageDivider" id="pageDivider">
+      <div class="pageDividerContainer">
+        <!-- <h2 class="section-title">PERSONAL <span>PROJECTS</span></h2> -->
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <h2 class="section-title">PERSONAL <span>PROJECTS</span></h2>
+        <p class="section-subtitle">
+          A selection of games I've made.
+        </p>
+
+        <div class="projects-grid">
+
+          <article class="project-card">
+            <a href="./Pages/birds_revenge_page/birds_revenge_page.html">
+              <img src="./Project_photos/Birds_Revenge.png" alt="Project one">
+              <div class="project-info">
+                <h3>Bird's Revenge</h3>
+                <p>
+                  A 2D game inspired by flappy bird, wherein instead of controlling the bird, you control the pipes to score.
+                </p>
+                <p>
+                  <span>Contributions:</span><br>
+                  - Code, Assets such as Pipes and last background, & Gameplay design
+                </p>
+                <span class="tech">Godot Engine</span>
+                <span class="tech">Conventional Coding</span>
+                <span class="tech">2D</span>
+                <span class="tech">Singleplayer</span>
+                <span class="tech">Desktop</span>
+              </div>
+            </a>
+          </article>
+
+
+
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <h2 class="section-title">LET'S BUILD <span>TOGETHER.</span></h2>
+        <p>
+          Interested in working together or discussing
+          a game development project?
+        </p>
+        <a href="mailto:edgarjrmiranda@email.com" class="btn btn-primary">
+          SEND ME AN EMAIL ↗
+        </a>
+        <div class="brotha_socials">
+          <a href="https://www.linkedin.com/in/edgar-miranda-jr-5a5581347/">
+            <i class="fa fa-linkedin-square" style="font-size:36px"></i>
+          </a>
+          <a href="https://github.com/RagedStud25">
+            <i class="fa fa-github" style="font-size:36px"></i>
+          </a>
+          <a href="">
+            <i class="fa fa-facebook" style="font-size:36px"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Edgar Miranda Jr. All Rights Reserved.</p>
+    <p>Designed & Built with passion for games.</p>
+  </footer>
+
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const navLinks = document.getElementById('navLinks');
+
+    menuBtn.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('active');
+      menuBtn.setAttribute('aria-expanded', isOpen);
+      menuBtn.textContent = isOpen ? '✕' : '☰';
+    });
+
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('active');
+        menuBtn.setAttribute('aria-expanded', 'false');
+        menuBtn.textContent = '☰';
+      });
+    });
+
+
+    // GAMEPLAY VIDEO
+
+    const videoWrapper = document.getElementById('videoWrapper');
+    const portfolioVideo = document.getElementById('portfolioVideo');
+    const expandVideo = document.getElementById('expandVideo');
+
+    // Attempt autoplay
+    portfolioVideo.play().catch(error => {
+      console.log("Autoplay was blocked by the browser:", error);
+    });
+
+    // Expand video
+    expandVideo.addEventListener('click', async () => {
+      try {
+        if (!document.fullscreenElement) {
+          await videoWrapper.requestFullscreen();
+        } else {
+          await document.exitFullscreen();
+        }
+      } catch (error) {
+        console.error("Fullscreen error:", error);
+      }
+    });
+
+    // Update icon when entering or leaving fullscreen
+    document.addEventListener('fullscreenchange', () => {
+      if (document.fullscreenElement === videoWrapper) {
+        expandVideo.textContent = '✕';
+        expandVideo.setAttribute('aria-label', 'Exit fullscreen');
+      } else {
+        expandVideo.textContent = '⛶';
+        expandVideo.setAttribute('aria-label', 'View video fullscreen');
+      }
+    });
+
+  </script>
+
+</body>
+
+</html>

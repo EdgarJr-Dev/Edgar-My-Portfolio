@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edgar Development Portfolio</title>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="icon" type="image/x-icon" href="./faviconPortfolio.ico">
+
+</head>
+
+<body>
+
+  <header>
+    <nav class="navbar">
+      <a href="D:/Edgar_Portoflio/index.html" class="logo">EDGAR <span>MIRANDA JR.</span></a>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="D:/Edgar_Portoflio/index.html">🏠︎ Home</a></li>
+        <li><a href="D:/Edgar_Portoflio/index.html#projects">🗒 Projects</a></li>
+        <li><a href="D:/Edgar_Portoflio/index.html#about">ⓘ About</a></li>
+        <li><a href="D:/Edgar_Portoflio/index.html#contact">✉ Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="about" class="about">
+      <div class="container">
+        <h2 class="section-title">BIRD'S REVENGE</h2>
+        <div class="about-grid">
+
+          <!-- projects facts -->
+          <div class="project-facts-container">
+            <table style="margin: auto; border-spacing: 50px 5px;">
+              <tbody>
+                <tr>
+                  <td class="pp-facts-cell"><strong>Project Status</strong></td>
+                  <td class="pp-facts-cell">Done</td>
+                </tr>
+                <tr>
+                  <td class="pp-facts-cell"><strong>Project Type</strong></td>
+                  <td class="pp-facts-cell">Collaborated Personal Project</td>
+                </tr>
+                <tr>
+                  <td class="pp-facts-cell"><strong>Project Duration</strong></td>
+                  <td class="pp-facts-cell">~8 Days</td>
+                </tr>
+                <tr>
+                  <td class="pp-facts-cell"><strong>Software Used</strong></td>
+                  <td class="pp-facts-cell">Godot Engine</td>
+                </tr>
+                <tr>
+                  <td class="pp-facts-cell"><strong>Languages Used</strong></td>
+                  <td class="pp-facts-cell">GDScript</td>
+                </tr>
+                <tr>
+                  <td class="pp-facts-cell"><strong>Primary Role(s)</strong></td>
+                  <td class="pp-facts-cell">Game Developer</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <!-- end of projects facts -->
+
+          <!-- projects contents -->
+          <div class="project-contents">
+            <h1>About Bird's Revenge</h1>
+            <p>
+              My first ever project on Godot. This game was made during my college days, with my classmates. My main
+              role on this project is I was the one who's coding the game, and my teammates handles the assets and
+              testing of the project.
+            </p>
+            <br>
+
+            <!-- Start -->
+            <h1>Gameplay Aspect</h1>
+            <p>
+              The pipes that you control on this game is dynamically created, and each time you scored 5 points, the
+              speed, background music, and background picture also changes. Well the speed is increased dynamically, so
+              that that it feels gradual rather than instant.
+              <br>
+              <br>
+
+            </p>
+
+            <section id="autoPlayVideo">
+              <div class="video-wrapper" id="videoWrapper">
+
+                <video id="portfolioVideo" controls autoplay muted loop playsinline preload="auto">
+                  <source src="D:/Edgar_Portoflio/Videos/Birds_revenge_vids/birds_revenge_gameplay.mp4" type="video/mp4">
+                  Your browser does not support HTML video.
+                </video>
+
+              </div>
+            </section>
+            <!-- End  -->
+          </div>
+          <!-- end of projects contents -->
+        </div>
+      </div>
+    </section>
+
+    <script>
+      const menuBtn = document.getElementById('menuBtn');
+      const navLinks = document.getElementById('navLinks');
+
+      menuBtn.addEventListener('click', () => {
+        const isOpen = navLinks.classList.toggle('active');
+        menuBtn.setAttribute('aria-expanded', isOpen);
+        menuBtn.textContent = isOpen ? '✕' : '☰';
+      });
+
+      document.querySelectorAll('.nav-links a').forEach(link => {
+        link.addEventListener('click', () => {
+          navLinks.classList.remove('active');
+          menuBtn.setAttribute('aria-expanded', 'false');
+          menuBtn.textContent = '☰';
+        });
+      });
+
+    </script>
+
+  </main>
+
+  <footer>
+    <p>© 2026 Edgar Miranda Jr. All Rights Reserved.</p>
+    <p>Designed & Built with passion for games.</p>
+  </footer>
+
+</body>
+
+</html>
