@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edgar Development Portfolio</title>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="icon" type="image/x-icon" href="./faviconPortfolio.ico">
+
+</head>
+
+<body>
+
+  <header>
+    <nav class="navbar">
+      <a href="D:/Edgar_Portoflio/index.html" class="logo">EDGAR <span>MIRANDA JR.</span></a>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="D:/Edgar_Portoflio/index.html">🏠︎ Home</a></li>
+        <li><a href="D:/Edgar_Portoflio/index.html#projects">🗒 Projects</a></li>
+        <li><a href="D:/Edgar_Portoflio/index.html#about">ⓘ About</a></li>
+        <li><a href="D:/Edgar_Portoflio/index.html#contact">✉ Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="about" class="about">
+      <div class="container">
+        <h2 class="section-title">Hide and Seek Playcanvas</h2>
+        <div class="about-grid">
+
+          <!-- projects facts -->
+          <div class="project-facts-container">
+            <table style="margin: auto; border-spacing: 50px 5px;">
+              <tbody>
+                <tr>
+                  <td class="pp-facts-cell"><strong>Project Status</strong></td>
+                  <td class="pp-facts-cell">Published</td>
+                </tr>
+                <tr>
+                  <td class="pp-facts-cell"><strong>Project Type</strong></td>
+                  <td class="pp-facts-cell">Professional Project</td>
+                </tr>
+                <tr>
+                  <td class="pp-facts-cell"><strong>Project Duration</strong></td>
+                  <td class="pp-facts-cell">~4 months</td>
+                </tr>
+                <tr>
+                  <td class="pp-facts-cell"><strong>Software Used</strong></td>
+                  <td class="pp-facts-cell">Playcanvas Engine</td>
+                </tr>
+                <tr>
+                  <td class="pp-facts-cell"><strong>Languages Used</strong></td>
+                  <td class="pp-facts-cell">Javascript, PHP, Firebase api</td>
+                </tr>
+                <tr>
+                  <td class="pp-facts-cell"><strong>Primary Role(s)</strong></td>
+                  <td class="pp-facts-cell">Junior Game Developer</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <!-- end of projects facts -->
+
+          <!-- projects contents -->
+          <div class="project-contents">
+            <h1>About Hide and Seek PC</h1>
+            <p>
+              Hide and seek playcanvas is the lightweight version of the original Hide and Seek UE, I've worked with my
+              team to make this playable on almost all devices. My role on this project is to also develop new or
+              existing systems within the game. I'm mostly tasked on AIs and integrating certain APIs when I got
+              deployed on this project.
+            </p>
+            <br>
+
+            <!-- Start -->
+            <h1>Seeker AI roaming modes</h1>
+            <p>
+              I designed and developed remember count and container search modes for seeker AI which can be mix and
+              match. This makes the seeker AIs to not have any blindspots on a map, and make the player to actively hide
+              around places, kind of like a stealth game.
+            </p>
+            <br>
+
+            <h3>Container Search mode</h3>
+            <p>
+              Uses container ids for which container the AI will search around
+              repeatedly. For example, container search is set to 3,1,2, The AIs will look around the containers with
+              that specific ids in order.
+              <br>
+              <br>
+              note: the input can be 1,2,3 seperated by comma or 1-3 seperated by a dash.
+            </p>
+            <br>
+
+            <section id="autoPlayVideo">
+              <div class="video-wrapper" id="videoWrapper">
+
+                <video id="portfolioVideo" controls autoplay muted loop playsinline preload="auto">
+                  <source src="D:/Edgar_Portoflio/Videos/hide_pc_compressed/container_search_cmprs.mp4"
+                    type="video/mp4">
+                  Your browser does not support HTML video.
+                </video>
+
+              </div>
+            </section>
+            <br>
+
+            <h3>Remember Count mode</h3>
+            <p>
+              Unlike Container Search, this mode makes seeker AI to search nearby containers and tracks them using a
+              Remember Count.
+              <br>
+              For example, if the Remember Count is set to 3, the seeker AI searches 3 containers before returning to
+              the
+              first one and repeating the cycle in the same sequence.
+              <br>
+              <br>
+              note: the input can be added via querystring at the actual url of the game.
+            </p>
+            <br>
+
+            <section id="autoPlayVideo">
+              <div class="video-wrapper" id="videoWrapper">
+
+                <video id="portfolioVideo" controls autoplay muted loop playsinline preload="auto">
+                  <source src="D:/Edgar_Portoflio/Videos/hide_pc_compressed/remember_count_cmprs.mp4" type="video/mp4">
+                  Your browser does not support HTML video.
+                </video>
+
+              </div>
+            </section>
+            <!-- End  -->
+
+            <!-- Start -->
+            <h1>Seeker AI Detection modes</h1>
+            <p>
+              I developed two detection modes for seeker AI. This makes hiding a bit more dynamic than just standing
+              still on a corner. This can also be mix and match on the seeker modes I've mentiond earlier.
+            </p>
+            <br>
+
+            <h3>Sight-base detection</h3>
+            <p>
+              Uses dynamic cone-based collision in front of seeker to detect players. If a player is behind a wall or
+              something else, the seeker AI can't detect it unless it sees the player directly without any obstacles
+              blocking it.
+              <br>
+              <br>
+              note: the range of the cone can be adjusted via json.
+            </p>
+            <br>
+
+            <section id="autoPlayVideo">
+              <div class="video-wrapper" id="videoWrapper">
+
+                <video id="portfolioVideo" controls autoplay muted loop playsinline preload="auto">
+                  <source src="D:/Edgar_Portoflio/Videos/hide_pc_compressed/Seeker_AI_conebased_cpmrs.mp4"
+                    type="video/mp4">
+                  Your browser does not support HTML video.
+                </video>
+
+              </div>
+            </section>
+            <br>
+
+            <h3>Radius-base detection</h3>
+            <p>
+              Uses dynamic sphere-based collision in center of seeker AI to detect players. Unlike the sight base, this
+              one can detect player even if something is blocking its vision. As long as the player enters the sphere,
+              it will be chased. The only way to lose this AI is to outrun the range of it.
+              <br>
+              <br>
+              note: the radius can be adjusted via json.
+            </p>
+            <br>
+
+            <section id="autoPlayVideo">
+              <div class="video-wrapper" id="videoWrapper">
+
+                <video id="portfolioVideo" controls autoplay muted loop playsinline preload="auto">
+                  <source src="D:/Edgar_Portoflio/Videos/hide_pc_compressed/Seeker_AI_radiusbased_cpmrs.mp4"
+                    type="video/mp4">
+                  Your browser does not support HTML video.
+                </video>
+
+              </div>
+            </section>
+            <!-- End  -->
+
+            <!-- Start -->
+            <h1>Healthbar</h1>
+            <p>
+              I worked with my team to develop the Healthbar functionality for the Hiders. It's a simple healthbar that
+              have changeable values such as the Max health, Health regen, and Regen Delay. The values can also be
+              edited on JSON via hider stats.
+            </p>
+            <br>
+
+            <section id="autoPlayVideo">
+              <div class="video-wrapper" id="videoWrapper">
+
+                <video id="portfolioVideo" controls autoplay muted loop playsinline preload="auto">
+                  <source src="D:/Edgar_Portoflio/Videos/hide_pc_compressed/healthbar_cmprs.mp4" type="video/mp4">
+                  Your browser does not support HTML video.
+                </video>
+
+              </div>
+            </section>
+            <!-- End  -->
+
+            <!-- Start -->
+            <h1>Firebase login api integration</h1>
+            <p>
+              I integrated Fire login api for hide and seek playcanvas, alongside the xsolla login api. The firebase
+              login api is the second option we had for this game, incase we ever got trouble on the xsolla one.
+              <br>
+              <br>
+              note: the login options can be Google, Facebook, or Twitter account. Credentials are blurred for privacy
+              reasons.
+            </p>
+            <br>
+
+            <section id="autoPlayVideo">
+              <div class="video-wrapper" id="videoWrapper">
+
+                <video id="portfolioVideo" controls autoplay muted loop playsinline preload="auto">
+                  <source src="D:/Edgar_Portoflio/Videos/hide_pc_compressed/firebase_login_google_cmprs.mp4"
+                    type="video/mp4">
+                  Your browser does not support HTML video.
+                </video>
+
+              </div>
+            </section>
+            <!-- End  -->
+
+            <!-- Start -->
+            <h1>Login Monitoring</h1>
+            <p>
+              I integrated a login monitoring system for hide and seek. This is to ensure that we are getting logins
+              from a real person and not a bot account.
+              <br>
+              <br>
+              note: Credentials are blurred for privacy
+              reasons.
+            </p>
+            <br>
+
+            <section id="autoPlayVideo">
+              <div class="video-wrapper" id="videoWrapper">
+
+                <video id="portfolioVideo" controls autoplay muted loop playsinline preload="auto">
+                  <source src="D:/Edgar_Portoflio/Videos/hide_pc_compressed/login_monitor_cmprs.mp4" type="video/mp4">
+                  Your browser does not support HTML video.
+                </video>
+
+              </div>
+            </section>
+            <!-- End  -->
+          </div>
+          <!-- end of projects contents -->
+        </div>
+      </div>
+    </section>
+
+    <script>
+      const menuBtn = document.getElementById('menuBtn');
+      const navLinks = document.getElementById('navLinks');
+
+      menuBtn.addEventListener('click', () => {
+        const isOpen = navLinks.classList.toggle('active');
+        menuBtn.setAttribute('aria-expanded', isOpen);
+        menuBtn.textContent = isOpen ? '✕' : '☰';
+      });
+
+      document.querySelectorAll('.nav-links a').forEach(link => {
+        link.addEventListener('click', () => {
+          navLinks.classList.remove('active');
+          menuBtn.setAttribute('aria-expanded', 'false');
+          menuBtn.textContent = '☰';
+        });
+      });
+
+    </script>
+
+  </main>
+
+  <footer>
+    <p>© 2026 Edgar Miranda Jr. All Rights Reserved.</p>
+    <p>Designed & Built with passion for games.</p>
+  </footer>
+
+</body>
+
+</html>

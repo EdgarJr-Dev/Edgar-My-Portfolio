@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edgar Development Portfolio</title>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="icon" type="image/x-icon" href="./faviconPortfolio.ico">
+
+</head>
+
+<body>
+
+  <header>
+    <nav class="navbar">
+      <a href="D:/Edgar_Portoflio/index.html" class="logo">EDGAR <span>MIRANDA JR.</span></a>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="D:/Edgar_Portoflio/index.html">🏠︎ Home</a></li>
+        <li><a href="D:/Edgar_Portoflio/index.html#projects">🗒 Projects</a></li>
+        <li><a href="D:/Edgar_Portoflio/index.html#about">ⓘ About</a></li>
+        <li><a href="D:/Edgar_Portoflio/index.html#contact">✉ Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="about" class="about">
+      <div class="container">
+        <h2 class="section-title">AFROG</h2>
+        <div class="about-grid">
+
+          <!-- projects facts -->
+          <div class="project-facts-container">
+            <table style="margin: auto; border-spacing: 50px 5px;">
+              <tbody>
+                <tr>
+                  <td class="pp-facts-cell"><strong>Project Status</strong></td>
+                  <td class="pp-facts-cell">On Development</td>
+                </tr>
+                <tr>
+                  <td class="pp-facts-cell"><strong>Project Type</strong></td>
+                  <td class="pp-facts-cell">Professional Project</td>
+                </tr>
+                <tr>
+                  <td class="pp-facts-cell"><strong>Project Duration</strong></td>
+                  <td class="pp-facts-cell">~8 months</td>
+                </tr>
+                <tr>
+                  <td class="pp-facts-cell"><strong>Software Used</strong></td>
+                  <td class="pp-facts-cell">Unreal Engine 5.6</td>
+                </tr>
+                <tr>
+                  <td class="pp-facts-cell"><strong>Languages Used</strong></td>
+                  <td class="pp-facts-cell">Blueprints</td>
+                </tr>
+                <tr>
+                  <td class="pp-facts-cell"><strong>Primary Role(s)</strong></td>
+                  <td class="pp-facts-cell">Junior Game Developer</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <!-- end of projects facts -->
+
+          <!-- projects contents -->
+          <div class="project-contents">
+            <h1>About AFROG</h1>
+            <p>Afrog is my first Unreal Engine game, I transitioned to this game after Hide playcanvas got published. My
+              role on this project is develop new or existing functionalities, fix reported issues by the QAs, and
+              provide assistance to game designers on explaining how my system works and how to set it up. I've made a
+              handful of contributions on this project that I
+              will discuss below. This projected helped me a lot on understanding how Unreal engine 5.6 blueprints work.
+            </p>
+            <br>
+
+            <!-- Start -->
+            <h1>Range Projectile System</h1>
+            <p>
+              I developed a dynamic json based projectile system that can be used by any range monsters. This uses
+              animation notify blueprint to tweak the exact moment a monster releases a projectile attack. Projectile
+              type, projectile speed, projectile damage, and damage modifier can all be edited via json.
+            </p>
+            <br>
+            <p>
+              The dynamic projectile has a handful of features, such as the ability to change the behavior of it. It can
+              be a bomb that deals splash damage or it can be AOE projectile that deals damage every second or it can be
+              a
+              normal projectile that can slow, stun, or ragdoll the player.
+            </p>
+            <br>
+
+            <section id="autoPlayVideo">
+              <div class="video-wrapper" id="videoWrapper">
+
+                <video id="portfolioVideo" controls autoplay muted loop playsinline preload="auto">
+                  <source src="D:/Edgar_Portoflio/Videos/afrog_compressed_vids/Projectiles_Section.mp4"
+                    type="video/mp4">
+                  Your browser does not support HTML video.
+                </video>
+
+              </div>
+            </section>
+            <!-- End  -->
+
+            <!-- Start -->
+            <h1>AOE 3D monster attack</h1>
+            <p>
+              I developed a json attack type for monster that engulf the monster with a sphere that will cause damage to
+              players that enters. The asset, size, duration, damage, and damage modifier can be change in json.
+            </p>
+            <br>
+
+            <section id="autoPlayVideo">
+              <div class="video-wrapper" id="videoWrapper">
+
+                <video id="portfolioVideo" controls autoplay muted loop playsinline preload="auto">
+                  <source src="D:/Edgar_Portoflio/Videos/afrog_compressed_vids/AOE_3D_compressed.mp4" type="video/mp4">
+                  Your browser does not support HTML video.
+                </video>
+
+              </div>
+            </section>
+            <!-- End  -->
+
+            <!-- Start -->
+            <h1>Monster Spawner System</h1>
+            <p>
+              I worked closely with my team to develop the monster spawner based on level id on AFROG. The spawner
+              consist of 3 types of spawn methods. Normal spawn, on-collide spawn, and click spawn. Everything can be
+              customized via json. Not only it spawns monster, but it also spawns the point which the monsters follow.
+            </p>
+            <br>
+
+            <section id="autoPlayVideo">
+              <div class="video-wrapper" id="videoWrapper">
+
+                <video id="portfolioVideo" controls autoplay muted loop playsinline preload="auto">
+                  <source src="D:/Edgar_Portoflio/Videos/afrog_compressed_vids/Seekpoint_compressed_full.mp4"
+                    type="video/mp4">
+                  Your browser does not support HTML video.
+                </video>
+
+              </div>
+            </section>
+            <!-- End  -->
+
+            <!-- Start -->
+            <h1>Monster Stats</h1>
+            <p>
+              I created a function that exposes all settings for the stats of all monsters so that it can all be edited
+              via json. It uses monster id and stat id to be able to mix and match stats.
+            </p>
+            <br>
+
+            <section id="autoPlayVideo">
+              <div class="img-wrapper" id="imgWrapper">
+
+                <img id="portfolioImg" src="D:/Edgar_Portoflio/Videos/afrog_videos/MonsterStats.jpg"
+                  alt="Description of the image">
+
+              </div>
+            </section>
+            <!-- End  -->
+
+            <!-- Start -->
+            <h1>Monster Traps</h1>
+            <p>
+              I developed a monster trap kind of like a booby trap. It has two types, the first type, damages and stuns
+              the player over tim, and can only be freed by another player. The second type is a one time damage and
+              pushes player away.
+            </p>
+            <br>
+
+            <p>
+              The first spike trap is mainly used for co-op mode as the player needs other player to pull him away. The
+              second spike trap is for both co-op and solo modes.
+            </p>
+            <br>
+
+            <section id="autoPlayVideo">
+              <div class="video-wrapper" id="videoWrapper">
+
+                <video id="portfolioVideo" controls autoplay muted loop playsinline preload="auto">
+                  <source src="D:/Edgar_Portoflio/Videos/afrog_compressed_vids/SpikeTrap_demo.mp4" type="video/mp4">
+                  Your browser does not support HTML video.
+                </video>
+
+              </div>
+            </section>
+            <!-- End  -->
+          </div>
+          <!-- end of projects contents -->
+        </div>
+      </div>
+    </section>
+
+    <script>
+      const menuBtn = document.getElementById('menuBtn');
+      const navLinks = document.getElementById('navLinks');
+
+      menuBtn.addEventListener('click', () => {
+        const isOpen = navLinks.classList.toggle('active');
+        menuBtn.setAttribute('aria-expanded', isOpen);
+        menuBtn.textContent = isOpen ? '✕' : '☰';
+      });
+
+      document.querySelectorAll('.nav-links a').forEach(link => {
+        link.addEventListener('click', () => {
+          navLinks.classList.remove('active');
+          menuBtn.setAttribute('aria-expanded', 'false');
+          menuBtn.textContent = '☰';
+        });
+      });
+
+    </script>
+
+  </main>
+
+  <footer>
+    <p>© 2026 Edgar Miranda Jr. All Rights Reserved.</p>
+    <p>Designed & Built with passion for games.</p>
+  </footer>
+
+</body>
+
+</html>
